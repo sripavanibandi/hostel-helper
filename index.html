@@ -1,26 +1,34 @@
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>e-Nivasa | Digital Hostel Complaint System</title>
+    <title>e-Nivasa | Digital Hostel Complaint System</title>
 
-  <meta
-    name="description"
-    content="Digital Hostel Complaint and Resolution System for students and hostel administration"
-  />
-  <meta name="author" content="Student Project" />
+    <meta
+      name="description"
+      content="Digital Hostel Complaint and Resolution System for students and hostel administration"
+    />
+    <meta name="author" content="Student Project" />
 
-  <!-- Disable favicon completely -->
-  <link rel="icon" href="data:," />
+    <!-- Disable favicon completely -->
+    <link rel="icon" href="data:," />
 
-  <!-- Open Graph (clean, no Lovable) -->
-  <meta property="og:title" content="e-Nivasa | Hostel Complaint System" />
-  <meta
-    property="og:description"
-    content="A web-based system for registering and tracking hostel complaints"
-  />
-  <meta property="og:type" content="website" />
+    <!-- Clean metadata -->
+    <meta property="og:title" content="e-Nivasa | Hostel Complaint System" />
+    <meta
+      property="og:description"
+      content="A web-based system for registering and tracking hostel complaints"
+    />
+    <meta property="og:type" content="website" />
+  </head>
 
-  <!-- Twitter (neutral) -->
-  <meta name="twitter:card" content="summary" />
-</head>
+  <body>
+    <!-- React mounts here -->
+    <div id="root"></div>
+
+    <!-- IMPORTANT: this loads your app -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
