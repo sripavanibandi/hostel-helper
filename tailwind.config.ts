@@ -57,6 +57,20 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        status: {
+          pending: "hsl(var(--status-pending))",
+          "pending-bg": "hsl(var(--status-pending-bg))",
+          progress: "hsl(var(--status-progress))",
+          "progress-bg": "hsl(var(--status-progress-bg))",
+          resolved: "hsl(var(--status-resolved))",
+          "resolved-bg": "hsl(var(--status-resolved-bg))",
+        },
+        category: {
+          water: "hsl(var(--category-water))",
+          electricity: "hsl(var(--category-electricity))",
+          cleaning: "hsl(var(--category-cleaning))",
+          maintenance: "hsl(var(--category-maintenance))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
