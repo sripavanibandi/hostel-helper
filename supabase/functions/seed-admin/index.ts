@@ -41,6 +41,9 @@ const ADMIN_EMAIL = 'admin@hostel.edu'
 const ADMIN_PASSWORD = 'admin123'
 const ADMIN_FULL_NAME = 'Hostel Warden'
 
+const ADMIN_EMAIL = 'admin@aditya.edu'
+const ADMIN_PASSWORD = 'aditya123'
+const ADMIN_FULL_NAME = 'aditya warden'
 Deno.serve(async (req) => {
   // Handle CORS preflight requests
   if (req.method === 'OPTIONS') {
